@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>入力時間測定</title>
+</head>
+<body>
+
+<h1>入力時間測定</h1>
+
+<h2>題</h2>
+<p>ここに問題文を入力してください。</p>
+
+<h2>解答欄</h2>
+
+<input type="text" placeholder="解答1"><br><br>
+<input type="text" placeholder="解答2"><br><br>
+<input type="text" placeholder="解答3"><br><br>
+<input type="text" placeholder="解答4"><br><br>
+<input type="text" placeholder="解答5"><br><br>
+
+<button id="startBtn">入力開始</button>
+<button id="stopBtn">入力終了</button>
+
+<h2>測定結果</h2>
+<div id="result">まだ測定していません。</div>
+
+<script>
+let startTime;
+
+document.getElementById("startBtn").addEventListener("click", function() {
+    startTime = new Date();
+    document.getElementById("result").textContent = "測定中...";
+});
+
+document.getElementById("stopBtn").addEventListener("click", function() {
+    if (!startTime) {
+        document.getElementById("result").textContent = "先に入力開始を押してください。";
+        return;
+    }
+
+    const endTime = new Date();
+    const seconds = ((endTime - startTime) / 1000).toFixed(2);
+
+    document.getElementById("result").textContent =
+        "入力時間は " + seconds + " 秒でした。";
+});
+</script>
+
+</body>
+</html>
