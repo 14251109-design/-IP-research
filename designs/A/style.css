@@ -1,0 +1,59 @@
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  font-weight: 900;
+  text-align: center;
+  margin-top: 40px;
+  background: #f5f5f5;
+}
+
+
+input {
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#startBtn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+}
+
+#stopBtn {
+  background: #f44336;
+  color: white;
+  border: none;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: blue;
+}
+
+input, button {
+  font-family: inherit;
+}
+.problems {
+  width: max-content;
+  margin: 0 auto;
+}
+
+.problem {
+  display: grid;
+  grid-template-columns: 3em auto;
+  text-align: left;
+  margin: 5px 0;
+}
+
+.number {
+  text-align: left;
+}
