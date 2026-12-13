@@ -1,0 +1,156 @@
+body {
+  font-family: sans-serif;
+  font-weight: 900;
+  text-align: center;
+  margin-top: 40px;
+  background: #EAF4FF;
+  color: #1E3A5F;
+}
+
+
+input {
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid #BFDBFE;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#startBtn {
+  background: #3B82F6;
+  color: white;
+  border: none;
+}
+
+#stopBtn {
+  background: #285A9F;
+  color: white;
+  border: none;
+}
+
+
+
+#result {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #1D4ED8;
+}
+
+input, button {
+  font-family: inherit;
+}
+
+/* 「計算しなさい」「解答欄」の色 */
+h2 {
+  color: #4776A8;
+}
+
+/* 説明文と計算問題の色 */
+p {
+  color: #7898B8;
+}
+
+/* 解答欄1：いちばん薄い青 */
+.answer1 {
+  border: 2px solid #BFD7EA;
+  background-color: #F4F9FD;
+}
+
+/* 解答欄2 */
+.answer2 {
+  border: 2px solid #8FB8D8;
+  background-color: #EAF4FB;
+}
+
+/* 解答欄3 */
+.answer3 {
+  border: 2px solid #5F9BCB;
+  background-color: #DCECF8;
+}
+
+/* 解答欄4 */
+.answer4 {
+  border: 2px solid #367DB5;
+  background-color: #C9E0F1;
+}
+
+/* 解答欄5：いちばん濃い青 */
+.answer5 {
+  border: 2px solid #1E5F91;
+  background-color: #B3D2E8;
+}
+
+/* 計算問題を上から下に向かって青くする */
+.color3 {
+  color: #9FC3DF;
+}
+
+.color4 {
+  color: #8FB8D8;
+}
+
+.color5 {
+  color: #5F9BCB;
+}
+
+.color6 {
+  color: #367DB5;
+}
+
+.color7 {
+  color: #1E5F91;
+}
+
+/* アンケートのリンクの色 */
+.color10 a {
+  color: #1E5F91;
+}
+
+/* 説明文2つの色をアンケートの文章に合わせる */
+.color8,
+.color9 {
+  color: #7898B8;
+}
+
+/* 入力開始の説明文と最初の問題の間隔 */
+.color2 {
+  margin-bottom: 4px;
+}
+
+.color3 {
+  margin-top: 4px;
+}
+
+/* 説明文の色を統一 */
+.color8,
+.color9,
+.color10 {
+  color: #7898B8;
+}
+
+
+
+/* 説明文と最初の問題の間隔 */
+.color2,
+.color3 {
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.problems {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.problems p {
+  text-align: left;
+}
