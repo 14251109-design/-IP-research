@@ -1,0 +1,121 @@
+body {
+  font-family: sans-serif;
+  font-weight: 900;
+  text-align: center;
+  margin-top: 40px;
+  background: white;
+  color: #1E3A5F;
+}
+
+
+input {
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid #BFDBFE;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#startBtn {
+  background: #F9A825;
+  color: white;
+  border: none;
+}
+
+#stopBtn {
+  background: #E53935;
+  color: white;
+  border: none;
+}
+
+
+
+#result {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #1D4ED8;
+}
+
+input, button {
+  font-family: inherit;
+}
+
+/* 「計算しなさい」「解答欄」の色 */
+h2 {
+  color: #4776A8;
+}
+
+/* 説明文と計算問題の色 */
+p {
+  color: #7898B8;
+}
+.color1  { color: #E53935; } /* 赤 */
+.color2  { color: #FB8C00; } /* オレンジ */
+.color3  { color: #F9A825; } /* 黄色 */
+.color4  { color: #43A047; } /* 緑 */
+.color5  { color: #00A878; } /* エメラルド */
+.color6  { color: #1E88E5; } /* 青 */
+.color7  { color: #3949AB; } /* インディゴ */
+.color8  { color: #8E24AA; } /* 紫 */
+.color9  { color: #D81B60; } /* ピンク */
+.color10 { color: #E85D75; } /* ローズ */
+.color11 { color: #2962FF; } /* コバルトブルー */
+
+/* 計算問題の間隔を狭くする */
+.color3,
+.color4,
+.color5,
+.color6,
+.color7 {
+  margin-top: 4px;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+/* 解答欄1：ピンク */
+.answer1 {
+  border: 2px solid #F06292;
+  background-color: #FFF0F5;
+}
+
+/* 解答欄2：オレンジ */
+.answer2 {
+  border: 2px solid #FB8C00;
+  background-color: #FFF3E0;
+}
+
+/* 解答欄3：黄色 */
+.answer3 {
+  border: 2px solid #F9A825;
+  background-color: #FFFDE7;
+}
+
+/* 解答欄4：緑 */
+.answer4 {
+  border: 2px solid #43A047;
+  background-color: #E8F5E9;
+}
+
+/* 解答欄5：水色 */
+.answer5 {
+  border: 2px solid #29B6F6;
+  background-color: #E1F5FE;
+}
+
+.problems {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.problems p {
+  text-align: left;
+}
