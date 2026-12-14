@@ -1,15 +1,173 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<title>私のホームページ</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>入力時間測定</title>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #F4F7FB;
+      color: #333333;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 50px auto;
+      padding: 35px;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    }
+
+    h1 {
+      text-align: center;
+      color: #285A9F;
+      font-size: 30px;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #888888;
+      font-size: 13px;
+      margin-bottom: 35px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .description {
+      text-align: center;
+      color: #777777;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 20px 0 8px;
+      font-size: 15px;
+    }
+
+    select {
+      width: 100%;
+      padding: 13px;
+      font-size: 16px;
+      border: 1px solid #CCCCCC;
+      border-radius: 6px;
+      background-color: white;
+      color: #333333;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 30px;
+      padding: 15px;
+      border: none;
+      border-radius: 6px;
+      background-color: #285A9F;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1E477F;
+    }
+
+    .note {
+      text-align: center;
+      font-size: 12px;
+      color: #999999;
+      margin-top: 20px;
+      line-height: 1.6;
+    }
+  </style>
 </head>
 
 <body>
 
-<h1>ようこそ！</h1>
+  <div class="container">
 
-<p>これは私が作った初めてあああのホームページです。</p>
+    <h1>入力時間測定</h1>
+    <p class="subtitle">iP 課題研究</p>
+
+    <h2>測定を始めましょう</h2>
+    <p class="description">
+      クラスと実施日を選択してください。
+    </p>
+
+    <label for="classSelect">クラス</label>
+    <select id="classSelect">
+      <option value="">クラスを選択してください</option>
+      <option value="1">1組</option>
+      <option value="2">2組</option>
+      <option value="3">3組</option>
+      <option value="4">4組</option>
+      <option value="5">5組</option>
+      <option value="6">6組</option>
+    </select>
+
+    <label for="daySelect">実施日</label>
+    <select id="daySelect">
+      <option value="">実施日を選択してください</option>
+      <option value="1">1日目</option>
+      <option value="2">2日目</option>
+      <option value="3">3日目</option>
+      <option value="4">4日目</option>
+    </select>
+
+    <button onclick="goToMeasurement()">
+      測定ページへ進む　→
+    </button>
+
+    <p class="note">
+      選択したクラス・実施日に対応する<br>
+      測定ページへ移動します。
+    </p>
+
+  </div>
+
+  <script>
+    function goToMeasurement() {
+
+      const classNumber =
+        document.getElementById("classSelect").value;
+
+      const day =
+        document.getElementById("daySelect").value;
+
+      if (classNumber === "" || day === "") {
+        alert("クラスと実施日を選択してください。");
+        return;
+      }
+
+      const designs = {
+        1: ["A", "A", "B", "B"],
+        2: ["C", "C", "D", "D"],
+        3: ["E", "E", "F", "F"],
+        4: ["G", "G", "H", "H"],
+        5: ["I", "I", "J", "J"],
+        6: ["K", "K", "L", "L"]
+      };
+
+      const design =
+        designs[classNumber][Number(day) - 1];
+
+      location.href = "./designs/" + design + "/";
+    }
+  </script>
 
 </body>
 </html>
+
