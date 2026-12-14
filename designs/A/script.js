@@ -1,25 +1,25 @@
-
-// 日付を取得する
-const params = new URLSearchParams(location.search);
-const day = Number(params.get("day")) || 1;
-
-// 日付ごとの計算問題
+// 日にちごとの計算式
 const problemSets = {
   1: ["4+2", "3+7", "21+25", "86+46", "506+197"],
-  2: ["5+3", "2+9", "32+14", "75+58", "604+198"],
-  3: ["6+1", "4+8", "43+25", "68+57", "703+198"],
-  4: ["7+2", "5+9", "51+27", "94+38", "805+196"]
+  2: ["5+3", "2+8", "32+14", "75+38", "408+296"],
+  3: ["6+1", "4+5", "23+16", "67+54", "305+184"],
+  4: ["7+2", "1+9", "42+13", "58+36", "617+205"]
 };
 
-// 選んだ日付の問題を表示する
-const selectedProblems = problemSets[day] || problemSets[1];
+// URLから何日目かを読み取る
+const params = new URLSearchParams(location.search);
+const day = params.get("day") || "1";
 
-document.querySelectorAll(".problem-expression").forEach((element, index) => {
-  element.textContent = selectedProblems[index];
-});
+// 計算式を表示する
+const expressions = document.querySelectorAll(".problem-expression");
 
+if (problemSets[day]) {
+  expressions.forEach((element, index) => {
+    element.textContent = problemSets[day][index];
+  });
+}
 
-// ここから下は今までのタイマー機能
+// 時間測定
 let startTime = null;
 
 document.getElementById("startBtn").addEventListener("click", () => {
