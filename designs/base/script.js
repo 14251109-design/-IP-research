@@ -3,6 +3,7 @@ const params = new URLSearchParams(location.search);
 const day = Number(params.get("day")) || 1;
 
 // 日付ごとの計算問題
+
 const problemSets = {
   1: ["4+2", "3+7", "21+25", "86+46", "506+197"],
   2: ["5+3", "2+9", "32+14", "75+58", "604+198"],
@@ -11,6 +12,7 @@ const problemSets = {
   5: ["8+1", "6+7", "24+35", "57+68", "487+196"],
   6: ["3+5", "8+6", "31+26", "79+54", "608+197"]
 };
+
 
 // 選んだ日付の問題を表示する
 const selectedProblems = problemSets[day] || problemSets[1];
