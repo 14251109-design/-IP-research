@@ -64,3 +64,40 @@ textElements.forEach(element => {
   element.style.fontFamily =
     `"${randomFonts[randomIndex]}", sans-serif`;
 });
+// 正誤判定
+document.getElementById("checkBtn").addEventListener("click", () => {
+
+  const answers = [];
+
+  // 現在表示されている5つの計算式から正解を計算
+  document.querySelectorAll(".problem-expression").forEach(element => {
+    const numbers = element.textContent.split("+").map(Number);
+    answers.push(numbers.reduce((a, b) => a + b, 0));
+  });
+
+  let correctCount = 0;
+  let resultHTML = "";
+
+  for (let i = 1; i <= 5; i++) {
+
+    const userAnswer =
+      document.getElementById("answer" + i).value.trim();
+
+    if (userAnswer !== "" && Number(userAnswer) === answers[i - 1]) {
+
+      resultHTML += "第" + i + "問：○ 正解！<br>";
+      correctCount++;
+
+    } else {
+
+      resultHTML += "第" + i + "問：× 不正解<br>";
+      resultHTML += "正解は " + answers[i - 1] + " です。<br>";
+
+    }
+  }
+
+  resultHTML += "<br>5問中 " + correctCount + " 問正解です。";
+
+  document.getElementById("checkResult").innerHTML = resultHTML;
+
+});
