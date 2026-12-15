@@ -60,3 +60,25 @@ input, button {
 .number {
   text-align: left;
 }
+
+
+
+/* 計算問題のめり込み防止 */
+.problem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.number {
+  min-width: 40px;
+  letter-spacing: 0;
+}
+
+.problem-expression {
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
