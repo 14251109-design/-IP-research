@@ -46,15 +46,3 @@ document.getElementById("stopBtn").addEventListener("click", () => {
   startTime = null;
 });
 
-const fonts = [
-  '"Mochiy Pop One"',
-  '"Noto Serif JP"',
-  '"RocknRoll One"',
-  '"Zen Kurenaido"',
-  '"DotGothic16"'
-];
-
-document.querySelectorAll(".random-font").forEach(element => {
-  const randomFont = fonts[Math.floor(Math.random() * fonts.length)];
-  element.style.fontFamily = randomFont;
-});
